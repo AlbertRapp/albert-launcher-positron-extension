@@ -11,7 +11,7 @@ md_version = "2.0"
 md_name = "Positron Projects"
 md_description = "Open Positron projects via Project Manager Extension"
 md_license = "MIT"
-md_url = "https://github.com/albertlauncher/python/tree/main/arch_wiki"
+md_url = "https://github.com/AlbertRapp/albert-launcher-positron-extension"
 md_authors = "@albertrapp"
 
 
