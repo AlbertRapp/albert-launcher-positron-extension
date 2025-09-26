@@ -1,7 +1,7 @@
 
 # Albert Launcher Plugin for Positron
 
-This is a plugin for the [albert launcher](https://albertlauncher.github.io/) which you can use to open projects/folders inside the Data Science IDE [Positron](https://positron.posit.co/).
+This is a plugin for the [Albert launcher](https://albertlauncher.github.io/) which you can use to open projects/folders inside the Data Science IDE [Positron](https://positron.posit.co/).
 
 
 ![Screen shot of using the launcher](demo.png)
@@ -33,7 +33,7 @@ You can also find this inside your Albert settings:
     git clone https://github.com/AlbertRapp/albert-launcher-positron-extension ~/Library/Application\ Support/Albert/python/plugins/albert-launcher-positron-extension
     ```
 
-2. Activate the extension inside Albert's settings.
+2. Restart Albert and activate the extension inside Albert's settings.
 
 3. Type `pos ` followed by your project/folder name and open selected project/folder.
 
