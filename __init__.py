@@ -95,6 +95,8 @@ class Plugin(PluginInstance, TriggerQueryHandler):
         for project in projects:
             name = project.get("name", "")
             path = project.get("fullPath", "")
+            if path == "":
+                path = project.get("rootPath", "")
             source = project.get("source", "unknown")
 
             if not stripped or stripped in name.lower():
